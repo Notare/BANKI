@@ -57,11 +57,11 @@ Most of the behavioral questions should be answered in the CAR format. At least 
   - **Action:** I recognized the need for better communication, so I approached my supervisor to clarify the requirements. I asked specific questions to ensure I fully understood what was needed.
   - **Result:** This proactive communication allowed me to create an accurate and effective spreadsheet. It improved my understanding of the task and strengthened my relationship with my supervisor, highlighting the importance of seeking clarity when needed.
 
-- [x] B4) Tell me about when you had to deal with conflict within your team. How was the conflict solved? How did you handle that? How would you deal with it now?
+- [ ] B4) Tell me about when you had to deal with conflict within your team. How was the conflict solved? How did you handle that? How would you deal with it now?
 
-  - **Cause:** During my internship, there was a conflict within our team about the approach to optimizing our data workflows.
-  - **Action:** I casually talked to each team member to understand their perspectives and concerns. Through these conversations, I facilitated an informal agreement on a hybrid approach that combined the best ideas from everyone.
-  - **Result:** The conflict was resolved, and we developed an efficient workflow that the entire team supported. This experience enhanced my conflict resolution and communication skills. I would still encourage open dialogue and early intervention to resolve conflicts informally and collaboratively, ensuring everyone feels heard and valued.
+  - **Cause:** 
+  - **Action:** 
+  - **Result:** 
 
 - [ ] B5) Give me an example of a time you had to take a creative and unusual approach to solve coding problem. How did this idea come to your mind? Why do you think it was unusual?
 
@@ -69,17 +69,17 @@ Most of the behavioral questions should be answered in the CAR format. At least 
   - **Action:** 
   - **Result:** 
 
-- [x] B6) Describe a situation in which you worked diligently on a project and it did not produce the desired results. Why didn't you get the desired results? What did you learn from the experience?
+- [ ] B6) Describe a situation in which you worked diligently on a project and it did not produce the desired results. Why didn't you get the desired results? What did you learn from the experience?
 
-  - **Cause:** I worked on a project to create a website that helps users discover an artist's top albums based on popularity from Last.fm.
-  - **Action:** While the website was functional, some parts of the code could have been optimized further. I had to prioritize functionality over optimization due to tight deadlines.
-  - **Result:** The website worked well, but with more time, the code could have been more efficient and maintainable. I learned the importance of balancing deadlines with code quality, and in the future, I would allocate more time for optimization and refactoring.
+  - **Cause:** 
+  - **Action:** 
+  - **Result:** 
 
 - [ ] B7) Give an example of an important project goal you reached and how you achieved it.
 
-  - **Cause:** In one of my projects, I aimed to create a website that helps users discover an artist's top albums based on popularity from Last.fm.
-  - **Action:** I meticulously planned the project, ensuring I understood the Last.fm API and designing a user-friendly interface. I implemented the necessary features and conducted thorough testing to ensure functionality and accuracy.
-  - **Result:** The website was successfully launched, receiving positive feedback from users for its ease of use and comprehensive information. This achievement showcased my ability to plan, execute, and deliver a complex project effectively.
+  - **Cause:** 
+  - **Action:** 
+  - **Result:** 
 
 - [ ] B8) Describe a situation in which you experienced difficulty in getting others to accept your ideas? What was your approach? How did this work? Were you able to successfully persuade someone to see things your way?
 
@@ -90,9 +90,9 @@ Most of the behavioral questions should be answered in the CAR format. At least 
 
 - [x] B9) Tell me about a situation when you were responsible for project planning. Did everything go according to your plan? If not, then why and what kind of counteractions did you have to take?
 
-  - **Cause:** In one of my projects, I planned the development of a website to help users discover an artist's top albums based on Last.fm listeners.
-  - **Action:** I created a detailed project plan with timelines and milestones.
-  - **Result:** Some information in the Last.fm API documentation was outdated, causing delays. After conducting additional research, I adjusted the code to work correctly. This experience highlighted the importance of adaptability and thorough research in project planning.
+  - **Cause:** 
+  - **Action:** 
+  - **Result:** 
 
 - [ ] B10) Tell me about a situation when you made a mistake at work. What happened exactly and how did you deal with it? What steps did you take to improve the situation?
 
