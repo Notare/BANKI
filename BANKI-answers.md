@@ -75,7 +75,7 @@ Most of the behavioral questions should be answered in the CAR format. At least 
   - **Action:** 
   - **Result:** 
 
-- [ ] B7) Give an example of an important project goal you reached and how you achieved it.
+- [x] on anki B7) Give an example of an important project goal you reached and how you achieved it.
 
   - **Cause:** 
   - **Action:** 
@@ -88,7 +88,7 @@ Most of the behavioral questions should be answered in the CAR format. At least 
   - **Action:** 
   - **Result:** 
 
-- [x] B9) Tell me about a situation when you were responsible for project planning. Did everything go according to your plan? If not, then why and what kind of counteractions did you have to take?
+- [ ] B9) Tell me about a situation when you were responsible for project planning. Did everything go according to your plan? If not, then why and what kind of counteractions did you have to take?
 
   - **Cause:** 
   - **Action:** 
@@ -105,7 +105,7 @@ Most of the behavioral questions should be answered in the CAR format. At least 
 
   - **Cause:** During a group project in college, one member was not completing his share of the tasks.
   - **Action:** I spoke directly with him to understand if he was facing any difficulties with the tasks. I offered assistance and clarified the expectations to help him complete his work.
-  - **Result:** He appreciated the support and improved his contributions to the project. The situation was resolved without needing to escalate it to our teacher. This experience taught me the value of addressing issues directly and offering help to ensure team success.
+  - **Result:** He appreciated the support and improved his contributions to the project. The situation was resolved without needing to escalate it to our teacher. 
 
 - [x] B12) Describe a situation when you worked effectively under pressure. How did you feel when working under pressure? What was going on, and how did you get through it?
 
@@ -143,7 +143,7 @@ Most of the behavioral questions should be answered in the CAR format. At least 
 
 - [x] B18) Tell me about your dream job?  What do you really want to do with your career?
 
-   - My dream job is one that allows me to help people through technology. I want to create innovative solutions that solve real-world problems and improve lives. My goal is to continuously learn and grow while contributing to projects that make technology accessible and beneficial for everyone.
+   - My dream job is one that allows me to help people through technology. I want to create solutions that solve real-world problems and improve lives. My goal is to continuously learn and grow while contributing to projects that make technology accessible and beneficial for everyone.
 
 - [ ] B19) Tell me a time when you failed.
 
@@ -151,16 +151,14 @@ Most of the behavioral questions should be answered in the CAR format. At least 
   - **Action:** 
   - **Result:** 
 
-- [x] B20) What do you read on a regular basis?
+- [ ] B20) What do you read on a regular basis?
       
-  - I regularly read tech blogs and industry news to stay updated on the latest developments in web development and programming to continuously improve my skills and knowledge. Additionally, I keep up with online forums and communities where developers share insights.
 
-- [x] B21) What's some critical feedback you've gotten recently?
+- [ ] B21) What's some critical feedback you've gotten recently?
 
-  - My college group provided feedback that working with me was always a pleasant surprise. They noted that I often delivered more than expected and stood out in technical terms. I was one of the first to be contacted when material needed to be delivered, and my contributions greatly aided the group's success. They also mentioned that part of what they learned was thanks to me, highlighting my ease in mastering technical aspects.
   
 
-- [ ] B22) Do you have any questions?
+- [x] B22) Do you have any questions?
    - What is the interview process like? What is the timeline?
    - What are some of the challenges for the person in this position?
    - What is a typical day in this position?
